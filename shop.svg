@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 290 165" aria-hidden="true">
+<circle cx="202" cy="72" r="62" fill="#f4b06a"/>
+<path d="M12 60h65m-44-8h33M211 29h55m-36-7h48" stroke="white" stroke-width="5" stroke-linecap="round"/>
+<path d="M0 165l50-43 22 8 48-37 61 36 59-37 50 32v41" fill="#bbceb5"/>
+<g stroke="#244f43" stroke-width="2.2" stroke-linejoin="round">
+<path d="M74 161V62H242V161" fill="#f9dfac"/>
+<rect x="84" y="96" width="77" height="44" fill="#8db1a5"/>
+<path d="M87 99h71v13h-71" fill="#628a80" stroke="none"/>
+<path d="M109 96v44m26-44v44M84 127h77" fill="none"/>
+<path d="M174 161V97h53v64" fill="#336759"/><path d="M181 104h39v35h-39z" fill="#aacbb9"/>
+<path d="M200 104v35M181 143v9"/>
+<path d="M75 52h166l15 26H60Z" fill="#fff5d9"/>
+<path d="M75 52L60 78h21l10-26m16 0-7 26h20l4-26m17 0-2 26h20V52m17 0 3 26h20l-6-26m17 0 8 26h20l-11-26" fill="#df7544" stroke="none"/>
+<path d="M60 78h196q-10 21-20 5-10 16-20 0-10 16-20 0-10 16-20 0-10 16-20 0-10 16-20 0-10 16-20 0-10 16-20 0-9 16-17 0-12 15-19-5Z" fill="#fff8e0"/>
+<rect x="103" y="20" width="105" height="33" rx="5" fill="#fff9df"/>
+<text x="155" y="43" text-anchor="middle" fill="#264e40" font-size="18" font-weight="bold" stroke="none">おにぎり</text>
+<path d="M88 126q8-22 16 0Zm25 0q8-22 16 0Zm26 0q8-22 16 0Z" fill="#fff"/>
+<path d="M47 142c-30 3-22-26-14-27 0-29 30-28 28 1 16 10 6 28-14 26ZM258 147q-20-2-11-23 9-16 12-2 22-29 21 8 4 17-22 17" fill="#79a282"/>
+<path d="M47 149v-31m-9 6 9 8m215 19v-17m0 6 8-9" fill="none"/>
+<path d="M34 143h26l-4 18H38Zm214 3h28l-4 15h-20Z" fill="#dd8653"/>
+<path d="M13 161h277"/></g></svg>
