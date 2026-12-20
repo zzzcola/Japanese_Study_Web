@@ -1,0 +1,16 @@
+# Keep local downloads, personal material, and generated archives out of version control.
+/private/
+/*.html
+/*.mp3
+/*.zip
+/*.json
+/需求评审.md
+*.part
+*.pdf
+*.env
+.env*
+__pycache__/
+*.pyc
+.venv/
+.DS_Store
+Thumbs.db

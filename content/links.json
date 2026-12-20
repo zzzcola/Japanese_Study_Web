@@ -1,0 +1,1126 @@
+{
+ "1": {
+  "read": "https://nihongodesk.com/reader/?book=minna-shokyu-1&lesson=lesson-01",
+  "tracks": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "video": [
+   [
+    "单词",
+    1
+   ],
+   [
+    "语法",
+    2
+   ],
+   [
+    "练习",
+    5
+   ]
+  ]
+ },
+ "2": {
+  "read": "https://nihongodesk.com/reader/?book=minna-shokyu-1&lesson=lesson-02",
+  "tracks": [
+   5,
+   6,
+   7,
+   8
+  ],
+  "video": [
+   [
+    "单词",
+    3
+   ],
+   [
+    "语法",
+    4
+   ],
+   [
+    "练习",
+    5
+   ]
+  ]
+ },
+ "3": {
+  "read": "https://nihongodesk.com/reader/?book=minna-shokyu-1&lesson=lesson-03",
+  "tracks": [
+   9,
+   10,
+   11
+  ],
+  "video": [
+   [
+    "单词",
+    6
+   ],
+   [
+    "语法",
+    7
+   ],
+   [
+    "练习",
+    8
+   ]
+  ]
+ },
+ "4": {
+  "read": "https://nihongodesk.com/reader/?book=minna-shokyu-1&lesson=lesson-04",
+  "tracks": [
+   12,
+   13,
+   14,
+   15,
+   16
+  ],
+  "video": [
+   [
+    "单词",
+    9
+   ],
+   [
+    "语法",
+    10
+   ],
+   [
+    "练习",
+    11
+   ]
+  ]
+ },
+ "5": {
+  "read": "https://nihongodesk.com/reader/?book=minna-shokyu-1&lesson=lesson-05",
+  "tracks": [
+   17,
+   18,
+   19,
+   20
+  ],
+  "video": [
+   [
+    "单词",
+    12
+   ],
+   [
+    "语法",
+    13
+   ],
+   [
+    "练习",
+    14
+   ]
+  ]
+ },
+ "6": {
+  "read": "https://nihongodesk.com/reader/?book=minna-shokyu-1&lesson=lesson-06",
+  "tracks": [
+   21,
+   22,
+   23
+  ],
+  "video": [
+   [
+    "单词",
+    15
+   ],
+   [
+    "语法",
+    16
+   ],
+   [
+    "练习",
+    17
+   ]
+  ]
+ },
+ "7": {
+  "read": "https://nihongodesk.com/reader/?book=minna-shokyu-1&lesson=lesson-07",
+  "tracks": [
+   24,
+   25,
+   26,
+   27
+  ],
+  "video": [
+   [
+    "单词",
+    18
+   ],
+   [
+    "语法",
+    19
+   ],
+   [
+    "练习",
+    20
+   ]
+  ]
+ },
+ "8": {
+  "read": "https://nihongodesk.com/reader/?book=minna-shokyu-1&lesson=lesson-08",
+  "tracks": [
+   28,
+   29,
+   30,
+   31
+  ],
+  "video": [
+   [
+    "单词",
+    21
+   ],
+   [
+    "语法",
+    22
+   ],
+   [
+    "练习",
+    23
+   ]
+  ]
+ },
+ "9": {
+  "read": "https://nihongodesk.com/reader/?book=minna-shokyu-1&lesson=lesson-09",
+  "tracks": [
+   32,
+   33,
+   34
+  ],
+  "video": [
+   [
+    "单词",
+    25
+   ],
+   [
+    "语法",
+    26
+   ],
+   [
+    "练习",
+    27
+   ]
+  ]
+ },
+ "10": {
+  "read": "https://nihongodesk.com/reader/?book=minna-shokyu-1&lesson=lesson-10",
+  "tracks": [
+   35,
+   36,
+   37,
+   38
+  ],
+  "video": [
+   [
+    "单词",
+    28
+   ],
+   [
+    "语法",
+    29
+   ],
+   [
+    "练习",
+    30
+   ]
+  ]
+ },
+ "11": {
+  "read": "https://nihongodesk.com/reader/?book=minna-shokyu-1&lesson=lesson-11",
+  "tracks": [
+   39,
+   40,
+   41,
+   42
+  ],
+  "video": [
+   [
+    "单词",
+    31
+   ],
+   [
+    "语法",
+    32
+   ],
+   [
+    "练习",
+    33
+   ]
+  ]
+ },
+ "12": {
+  "read": "https://nihongodesk.com/reader/?book=minna-shokyu-1&lesson=lesson-12",
+  "tracks": [
+   43,
+   44,
+   45
+  ],
+  "video": [
+   [
+    "单词",
+    34
+   ],
+   [
+    "语法",
+    35
+   ],
+   [
+    "练习",
+    36
+   ]
+  ]
+ },
+ "13": {
+  "read": "https://nihongodesk.com/reader/?book=minna-shokyu-1&lesson=lesson-13",
+  "tracks": [
+   46,
+   47,
+   48
+  ],
+  "video": [
+   [
+    "单词",
+    37
+   ],
+   [
+    "语法",
+    38
+   ],
+   [
+    "练习",
+    39
+   ]
+  ]
+ },
+ "14": {
+  "read": "https://nihongodesk.com/reader/?book=minna-shokyu-1&lesson=lesson-14",
+  "tracks": [
+   49,
+   50,
+   51,
+   52
+  ],
+  "video": [
+   [
+    "单词",
+    40
+   ],
+   [
+    "语法",
+    41
+   ],
+   [
+    "练习",
+    42
+   ]
+  ]
+ },
+ "15": {
+  "read": "https://nihongodesk.com/reader/?book=minna-shokyu-1&lesson=lesson-15",
+  "tracks": [
+   53,
+   54,
+   55
+  ],
+  "video": [
+   [
+    "单词",
+    43
+   ],
+   [
+    "语法",
+    44
+   ],
+   [
+    "练习",
+    45
+   ]
+  ]
+ },
+ "16": {
+  "read": "https://nihongodesk.com/reader/?book=minna-shokyu-1&lesson=lesson-16",
+  "tracks": [
+   56,
+   57,
+   58,
+   59
+  ],
+  "video": [
+   [
+    "单词",
+    46
+   ],
+   [
+    "语法",
+    47
+   ],
+   [
+    "练习",
+    48
+   ]
+  ]
+ },
+ "17": {
+  "read": "https://nihongodesk.com/reader/?book=minna-shokyu-1&lesson=lesson-17",
+  "tracks": [
+   60,
+   61,
+   62
+  ],
+  "video": [
+   [
+    "单词",
+    49
+   ],
+   [
+    "语法",
+    50
+   ],
+   [
+    "练习",
+    51
+   ]
+  ]
+ },
+ "18": {
+  "read": "https://nihongodesk.com/reader/?book=minna-shokyu-1&lesson=lesson-18",
+  "tracks": [
+   63,
+   64,
+   65
+  ],
+  "video": [
+   [
+    "单词",
+    52
+   ],
+   [
+    "语法",
+    53
+   ],
+   [
+    "练习",
+    54
+   ]
+  ]
+ },
+ "19": {
+  "read": "https://nihongodesk.com/reader/?book=minna-shokyu-1&lesson=lesson-19",
+  "tracks": [
+   66,
+   67,
+   68
+  ],
+  "video": [
+   [
+    "单词",
+    55
+   ],
+   [
+    "语法",
+    56
+   ],
+   [
+    "练习",
+    57
+   ]
+  ]
+ },
+ "20": {
+  "read": "https://nihongodesk.com/reader/?book=minna-shokyu-1&lesson=lesson-20",
+  "tracks": [
+   69,
+   70,
+   71
+  ],
+  "video": [
+   [
+    "单词",
+    58
+   ],
+   [
+    "语法",
+    59
+   ],
+   [
+    "练习",
+    60
+   ]
+  ]
+ },
+ "21": {
+  "read": "https://nihongodesk.com/reader/?book=minna-shokyu-1&lesson=lesson-21",
+  "tracks": [
+   72,
+   73,
+   74
+  ],
+  "video": [
+   [
+    "单词",
+    61
+   ],
+   [
+    "语法",
+    62
+   ],
+   [
+    "练习",
+    63
+   ]
+  ]
+ },
+ "22": {
+  "read": "https://nihongodesk.com/reader/?book=minna-shokyu-1&lesson=lesson-22",
+  "tracks": [
+   75,
+   76,
+   77
+  ],
+  "video": [
+   [
+    "单词",
+    64
+   ],
+   [
+    "语法1",
+    65
+   ],
+   [
+    "语法2",
+    66
+   ],
+   [
+    "练习",
+    67
+   ]
+  ]
+ },
+ "23": {
+  "read": "https://nihongodesk.com/reader/?book=minna-shokyu-1&lesson=lesson-23",
+  "tracks": [
+   78,
+   79,
+   80,
+   81
+  ],
+  "video": [
+   [
+    "单词",
+    68
+   ],
+   [
+    "语法1",
+    69
+   ],
+   [
+    "语法2",
+    70
+   ],
+   [
+    "练习",
+    71
+   ]
+  ]
+ },
+ "24": {
+  "read": "https://nihongodesk.com/reader/?book=minna-shokyu-1&lesson=lesson-24",
+  "tracks": [
+   82,
+   83,
+   84
+  ],
+  "video": [
+   [
+    "单词",
+    72
+   ],
+   [
+    "语法1",
+    73
+   ],
+   [
+    "语法2",
+    74
+   ],
+   [
+    "练习",
+    75
+   ]
+  ]
+ },
+ "25": {
+  "read": "https://nihongodesk.com/reader/?book=minna-shokyu-1&lesson=lesson-25",
+  "tracks": [
+   85,
+   86,
+   87
+  ],
+  "video": [
+   [
+    "单词",
+    76
+   ],
+   [
+    "语法",
+    77
+   ],
+   [
+    "练习",
+    78
+   ]
+  ]
+ },
+ "26": {
+  "read": "https://nihongodesk.com/reader/?book=minna-shokyu-2&lesson=lesson-26",
+  "tracks": [
+   1,
+   2,
+   3
+  ],
+  "video": [
+   [
+    "单词",
+    79
+   ],
+   [
+    "语法",
+    80
+   ],
+   [
+    "练习",
+    81
+   ]
+  ]
+ },
+ "27": {
+  "read": "https://nihongodesk.com/reader/?book=minna-shokyu-2&lesson=lesson-27",
+  "tracks": [
+   4,
+   5,
+   6
+  ],
+  "video": [
+   [
+    "单词",
+    82
+   ],
+   [
+    "语法",
+    83
+   ],
+   [
+    "练习",
+    84
+   ]
+  ]
+ },
+ "28": {
+  "read": "https://nihongodesk.com/reader/?book=minna-shokyu-2&lesson=lesson-28",
+  "tracks": [
+   7,
+   8,
+   9
+  ],
+  "video": [
+   [
+    "单词",
+    85
+   ],
+   [
+    "语法",
+    86
+   ],
+   [
+    "练习",
+    87
+   ]
+  ]
+ },
+ "29": {
+  "read": "https://nihongodesk.com/reader/?book=minna-shokyu-2&lesson=lesson-29",
+  "tracks": [
+   10,
+   11,
+   12
+  ],
+  "video": [
+   [
+    "单词",
+    88
+   ],
+   [
+    "语法",
+    89
+   ],
+   [
+    "练习",
+    90
+   ]
+  ]
+ },
+ "30": {
+  "read": "https://nihongodesk.com/reader/?book=minna-shokyu-2&lesson=lesson-30",
+  "tracks": [
+   13,
+   14,
+   15
+  ],
+  "video": [
+   [
+    "单词",
+    91
+   ],
+   [
+    "语法",
+    92
+   ],
+   [
+    "练习",
+    93
+   ]
+  ]
+ },
+ "31": {
+  "read": "https://nihongodesk.com/reader/?book=minna-shokyu-2&lesson=lesson-31",
+  "tracks": [
+   16,
+   17,
+   18
+  ],
+  "video": [
+   [
+    "单词",
+    94
+   ],
+   [
+    "语法",
+    95
+   ],
+   [
+    "练习",
+    96
+   ]
+  ]
+ },
+ "32": {
+  "read": "https://nihongodesk.com/reader/?book=minna-shokyu-2&lesson=lesson-32",
+  "tracks": [
+   19,
+   20,
+   21
+  ],
+  "video": [
+   [
+    "单词",
+    97
+   ],
+   [
+    "语法",
+    98
+   ],
+   [
+    "练习",
+    99
+   ]
+  ]
+ },
+ "33": {
+  "read": "https://nihongodesk.com/reader/?book=minna-shokyu-2&lesson=lesson-33",
+  "tracks": [
+   22,
+   23,
+   24
+  ],
+  "video": [
+   [
+    "单词",
+    100
+   ],
+   [
+    "语法",
+    101
+   ],
+   [
+    "练习",
+    102
+   ]
+  ]
+ },
+ "34": {
+  "read": "https://nihongodesk.com/reader/?book=minna-shokyu-2&lesson=lesson-34",
+  "tracks": [
+   25,
+   26,
+   27
+  ],
+  "video": [
+   [
+    "单词",
+    103
+   ],
+   [
+    "语法",
+    104
+   ],
+   [
+    "练习",
+    105
+   ]
+  ]
+ },
+ "35": {
+  "read": "https://nihongodesk.com/reader/?book=minna-shokyu-2&lesson=lesson-35",
+  "tracks": [
+   28,
+   29,
+   30
+  ],
+  "video": [
+   [
+    "单词",
+    106
+   ],
+   [
+    "语法",
+    107
+   ],
+   [
+    "练习",
+    108
+   ]
+  ]
+ },
+ "36": {
+  "read": "https://nihongodesk.com/reader/?book=minna-shokyu-2&lesson=lesson-36",
+  "tracks": [
+   31,
+   32,
+   33
+  ],
+  "video": [
+   [
+    "单词",
+    109
+   ],
+   [
+    "语法",
+    110
+   ],
+   [
+    "练习",
+    111
+   ]
+  ]
+ },
+ "37": {
+  "read": "https://nihongodesk.com/reader/?book=minna-shokyu-2&lesson=lesson-37",
+  "tracks": [
+   34,
+   35,
+   36
+  ],
+  "video": [
+   [
+    "单词",
+    112
+   ],
+   [
+    "语法",
+    113
+   ],
+   [
+    "练习",
+    114
+   ]
+  ]
+ },
+ "38": {
+  "read": "https://nihongodesk.com/reader/?book=minna-shokyu-2&lesson=lesson-38",
+  "tracks": [
+   37,
+   38,
+   39
+  ],
+  "video": [
+   [
+    "单词",
+    115
+   ],
+   [
+    "语法",
+    116
+   ],
+   [
+    "练习",
+    117
+   ]
+  ]
+ },
+ "39": {
+  "read": "https://nihongodesk.com/reader/?book=minna-shokyu-2&lesson=lesson-39",
+  "tracks": [
+   40,
+   41,
+   42
+  ],
+  "video": [
+   [
+    "单词",
+    118
+   ],
+   [
+    "语法",
+    119
+   ],
+   [
+    "练习",
+    120
+   ]
+  ]
+ },
+ "40": {
+  "read": "https://nihongodesk.com/reader/?book=minna-shokyu-2&lesson=lesson-40",
+  "tracks": [
+   43,
+   44,
+   45
+  ],
+  "video": [
+   [
+    "单词",
+    121
+   ],
+   [
+    "语法",
+    122
+   ],
+   [
+    "练习",
+    123
+   ]
+  ]
+ },
+ "41": {
+  "read": "https://nihongodesk.com/reader/?book=minna-shokyu-2&lesson=lesson-41",
+  "tracks": [
+   46,
+   47,
+   48
+  ],
+  "video": [
+   [
+    "单词",
+    124
+   ],
+   [
+    "语法",
+    125
+   ],
+   [
+    "练习",
+    126
+   ]
+  ]
+ },
+ "42": {
+  "read": "https://nihongodesk.com/reader/?book=minna-shokyu-2&lesson=lesson-42",
+  "tracks": [
+   49,
+   50,
+   51
+  ],
+  "video": [
+   [
+    "单词",
+    127
+   ],
+   [
+    "语法",
+    128
+   ],
+   [
+    "练习",
+    129
+   ]
+  ]
+ },
+ "43": {
+  "read": "https://nihongodesk.com/reader/?book=minna-shokyu-2&lesson=lesson-43",
+  "tracks": [
+   52,
+   53,
+   54
+  ],
+  "video": [
+   [
+    "单词",
+    130
+   ],
+   [
+    "语法",
+    131
+   ],
+   [
+    "练习",
+    132
+   ]
+  ]
+ },
+ "44": {
+  "read": "https://nihongodesk.com/reader/?book=minna-shokyu-2&lesson=lesson-44",
+  "tracks": [
+   55,
+   56,
+   57
+  ],
+  "video": [
+   [
+    "单词",
+    133
+   ],
+   [
+    "语法",
+    134
+   ],
+   [
+    "练习",
+    135
+   ]
+  ]
+ },
+ "45": {
+  "read": "https://nihongodesk.com/reader/?book=minna-shokyu-2&lesson=lesson-45",
+  "tracks": [
+   58,
+   59,
+   60
+  ],
+  "video": [
+   [
+    "单词",
+    136
+   ],
+   [
+    "语法",
+    137
+   ],
+   [
+    "练习",
+    138
+   ]
+  ]
+ },
+ "46": {
+  "read": "https://nihongodesk.com/reader/?book=minna-shokyu-2&lesson=lesson-46",
+  "tracks": [
+   61,
+   62,
+   63
+  ],
+  "video": [
+   [
+    "单词",
+    139
+   ],
+   [
+    "语法",
+    140
+   ],
+   [
+    "练习",
+    141
+   ]
+  ]
+ },
+ "47": {
+  "read": "https://nihongodesk.com/reader/?book=minna-shokyu-2&lesson=lesson-47",
+  "tracks": [
+   64,
+   65,
+   66
+  ],
+  "video": [
+   [
+    "单词",
+    142
+   ],
+   [
+    "语法",
+    143
+   ],
+   [
+    "练习",
+    144
+   ]
+  ]
+ },
+ "48": {
+  "read": "https://nihongodesk.com/reader/?book=minna-shokyu-2&lesson=lesson-48",
+  "tracks": [
+   67,
+   68,
+   69
+  ],
+  "video": [
+   [
+    "单词",
+    145
+   ],
+   [
+    "语法",
+    146
+   ],
+   [
+    "练习",
+    147
+   ]
+  ]
+ },
+ "49": {
+  "read": "https://nihongodesk.com/reader/?book=minna-shokyu-2&lesson=lesson-49",
+  "tracks": [
+   70,
+   71,
+   72
+  ],
+  "video": [
+   [
+    "单词",
+    148
+   ],
+   [
+    "语法",
+    149
+   ],
+   [
+    "练习",
+    150
+   ]
+  ]
+ },
+ "50": {
+  "read": "https://nihongodesk.com/reader/?book=minna-shokyu-2&lesson=lesson-50",
+  "tracks": [
+   73,
+   74,
+   75
+  ],
+  "video": [
+   [
+    "单词",
+    148
+   ],
+   [
+    "语法",
+    149
+   ],
+   [
+    "练习",
+    150
+   ]
+  ]
+ }
+}
