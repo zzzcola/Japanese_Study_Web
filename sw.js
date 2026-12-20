@@ -13,6 +13,7 @@ self.addEventListener('activate',event=>event.waitUntil((async()=>{
 })()))
 self.addEventListener('fetch',event=>{
  const req=event.request
+ if(req.url.startsWith(new URL('study/',self.registration.scope).href))return
  if(req.method!=='GET'||!req.url.startsWith(self.registration.scope))return
  event.respondWith((async()=>{
   const cache=await caches.open(cacheName)
